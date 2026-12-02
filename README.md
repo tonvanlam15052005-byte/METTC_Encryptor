@@ -1,5 +1,3 @@
-Đã xem qua repo của bạn. Dưới đây là README hoàn chỉnh, thay thế toàn bộ emoji bằng các ký hiệu Unicode chuyên nghiệp (⬢, ▸, ◈, ◆, ○, ●, ★, ✦, ❖, ⟡, ⌘, ⏣, v.v.).
-
 ---
 
 # ⬢ METTC — Mapping Encryption Text To Confused
@@ -63,12 +61,6 @@ Tùy chỉnh số ký tự output theo ý muốn (miễn ≥ độ dài gốc). 
 - **Error Uniformity** — mọi lỗi giải mã đều trả về **cùng 1 thông báo** → không rò rỉ thông tin
 - **Timing Padding** — mọi nhánh lỗi đều tốn thời gian tương đương (180ms + jitter ngẫu nhiên) → chống timing attack
 - **DevTools Blocked** — không cho mở DevTools, F12, Ctrl+Shift+I, chuột phải Inspect ở bản release
-
----
-
-## ▸ Ảnh chụp màn hình
-
-> *Sẽ cập nhật sau*
 
 ---
 
@@ -360,7 +352,6 @@ Dự án này được phát hành dưới giấy phép [MIT License](LICENSE).
 ## ▸ Liên hệ
 
 - **GitHub Issues:** [Mở issue mới](https://github.com/tonvanlam15052005-byte/METTC_Encryptor/issues)
-- **Email:** *(cập nhật sau)*
 
 ---
 
@@ -371,5 +362,7 @@ Dự án này được phát hành dưới giấy phép [MIT License](LICENSE).
 Made with ❤ for the community.
 
 ★ Nếu bạn thấy hữu ích, hãy **star** repo này!
+
+*Được viết một phần bởi AI, không chính xác hoàn toàn và không thay thế trải nghiệm thật*
 
 </div>
